@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audiosphere</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+<body>
+
+<div class="container flex bg-black">
+
+    <!-- LEFT SECTION -->
+    <div class="left">
+
+        <div class="home bg-grey rounded m-1 p-1">
+            <div class="logo">
+                <img class=""invert src="close.svg" alt="">
+                <img class="invert" src="logo.svg" alt="Audiosphere">
+                <span class="brand-name">Audiosphere</span>
+            </div>
+
+            <ul>
+                <li><img class="invert" src="home.svg" alt="Home"></li>
+                <li><img class="invert" src="search.svg" alt="Search"></li>
+            </ul>
+        </div>
+
+        <div class="library bg-black rounded m-1 p-1">
+            <div class="heading">
+                <img class="invert" src="playlist.svg" alt="">
+                <h2>Your Library</h2>
+            </div>
+            <div class ="songList">
+                <ul>
+                    <li>
+                        <img class ="inver"src="music.svg" alt="">
+                        <div class="info">
+                            <div>Song name</div>
+                            <div>Song Artist</div>
+                        </div>
+                        <img class="playnow">
+                        <div class="seek"></div>
+                        <span>Play New</span>
+                        <img src="invert" alt="play.svg">
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div><a href="#">Legal</a></div>
+            <div><a href="#">Privacy Center</a></div>
+            <div><a href="#">Privacy Policy</a></div>
+            <div><a href="#">Cookies</a></div>
+            <div><a href="#">About Ads</a></div>
+            <div><a href="#">Accessibility</a></div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SECTION -->
+    <div class="right border">
+
+        <div class="header">
+            <div class="nav">
+                <img class ="invert"src="hambuger.svg" alt="" srcset="">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 6L9 12L15 18"
+                          stroke="#141B34"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 6L15 12L9 18"
+                          stroke="#141B34"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <div class="buttons">
+                <button class="signupbtn">Sign up</button>
+                <button class="loginbtn">Log in</button>
+            </div>
+        </div>
+
+        <div class="Audiosphere-playlists">
+            <h1>Audiosphere Playlists</h1>
+
+            <div class="cardcontainer">
+
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b27342070afa09e06a2f9bb2483d" alt="Happy Hits">
+                    <h2>Happy Hits!</h2>
+                    <p>Hits to boost your mood and fill you with happiness.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b27342070afa09e06a2f9bb2483d" alt="Chill Vibes">
+                    <h2>Chill Vibes</h2>
+                    <p>Relax and unwind with the best chill tracks.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b273d421c37d9cf4bbee71844c24" alt="Khat">
+                    <h2>Khat</h2>
+                    <p>Enjoy the latest trending Punjabi hits.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b273c034e7aee0628ead7e9a39d8" alt="Thinking of You">
+                    <h2>Thinking of You</h2>
+                    <p>Romantic and soulful tracks collection.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d00001e028ac2cb0546ee8b7957d86e84" alt="Lofi Beats">
+                    <h2>Lofi Beats</h2>
+                    <p>Calm lofi beats to help you focus.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="Audioplaylists">
+            <h1>Audiosphere playlists</h1>
+
+            <div class="cardcontainer"></div>
+
+            <div class="playbar">
+                <div class="songinfo"></div>
+
+                <div class="songbuttons">
+                    <img src="prevsongs.svg" alt="">
+                    <img src="play.svg" alt="">
+                    <img src="nextsong.svg" alt="">
+                </div>
+
+                <div class="songtime"></div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
